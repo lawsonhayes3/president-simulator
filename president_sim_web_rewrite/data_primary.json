@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Primary: Party Activists Demand Purity",
+    "body": "A faction threatens to stay home unless you adopt their platform.",
+    "choices": [
+      {
+        "text": "Adopt their plank",
+        "hint": "+polls now, -integrity, +polarization",
+        "dS": {
+          "polls": 3,
+          "integrity": -4,
+          "scandal": 2
+        },
+        "dC": {
+          "polarization": 4
+        },
+        "log": "You move toward activists; moderates get nervous."
+      },
+      {
+        "text": "Hold your line",
+        "hint": "+integrity, -polls",
+        "dS": {
+          "polls": -2,
+          "integrity": 3
+        },
+        "dC": {
+          "polarization": -1
+        },
+        "log": "You stay consistent; some activists rage online."
+      },
+      {
+        "text": "Quietly promise access later",
+        "hint": "+polls, big scandal risk",
+        "dS": {
+          "polls": 2,
+          "integrity": -6,
+          "scandal": 6
+        },
+        "dC": {
+          "polarization": 2
+        },
+        "log": "Backroom promises create future liabilities.",
+        "unethical": true
+      }
+    ]
+  },
+  {
+    "title": "Primary: Debate Clip Goes Viral",
+    "body": "Your opponent lands a punchy line. You can respond fast\u2014or careful.",
+    "choices": [
+      {
+        "text": "Immediate rebuttal with receipts",
+        "hint": "+integrity, small +polls, -money",
+        "dS": {
+          "polls": 2,
+          "integrity": 2,
+          "money": -6000
+        },
+        "log": "You counter with facts. It stabilizes support."
+      },
+      {
+        "text": "Punch back harder",
+        "hint": "+polls, +scandal",
+        "dS": {
+          "polls": 3,
+          "integrity": -2,
+          "scandal": 3
+        },
+        "dC": {
+          "mediaTrust": -2
+        },
+        "log": "It fires up your base. Fact-checkers light you up."
+      },
+      {
+        "text": "Ignore it; stay on message",
+        "hint": "-polls, +integrity",
+        "dS": {
+          "polls": -2,
+          "integrity": 2
+        },
+        "log": "You don\u2019t chase the news cycle, but you look weak."
+      }
+    ]
+  },
+  {
+    "title": "Primary: Opponent\u2019s Dirt Offered",
+    "body": "A consultant claims they can 'find something' on your primary rival.",
+    "choices": [
+      {
+        "text": "Refuse; keep it clean",
+        "hint": "+integrity",
+        "dS": {
+          "integrity": 4
+        },
+        "log": "You reject opposition research shenanigans."
+      },
+      {
+        "text": "Greenlight legal opposition research",
+        "hint": "+polls, -money",
+        "dS": {
+          "polls": 2,
+          "money": -8000,
+          "scandal": 1
+        },
+        "log": "You approve standard research; something useful surfaces."
+      },
+      {
+        "text": "Approve a smear campaign",
+        "hint": "+polls, huge ethics risk",
+        "dS": {
+          "polls": 4,
+          "integrity": -12,
+          "scandal": 10,
+          "investigation": 4
+        },
+        "dC": {
+          "mediaTrust": -4
+        },
+        "log": "The smear hits hard. If exposed, it will haunt you.",
+        "unethical": true
+      }
+    ]
+  }
+]

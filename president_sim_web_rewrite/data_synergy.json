@@ -1,0 +1,34 @@
+{
+  "neutral": {
+    "Centrist Governor": 2,
+    "Popular Mayor": 1,
+    "Tech/Policy Reformer": 1,
+    "National Security Expert": 1,
+    "Firebrand Senator": 0,
+    "Anti-Corruption Prosecutor": 1
+  },
+  "populist": {
+    "Firebrand Senator": 2,
+    "Popular Mayor": 1,
+    "Centrist Governor": 0,
+    "Tech/Policy Reformer": 0,
+    "National Security Expert": 0,
+    "Anti-Corruption Prosecutor": 1
+  },
+  "technocrat": {
+    "Tech/Policy Reformer": 2,
+    "Centrist Governor": 1,
+    "National Security Expert": 1,
+    "Anti-Corruption Prosecutor": 1,
+    "Popular Mayor": 0,
+    "Firebrand Senator": 0
+  },
+  "hardline": {
+    "National Security Expert": 2,
+    "Firebrand Senator": 1,
+    "Centrist Governor": 0,
+    "Popular Mayor": 0,
+    "Tech/Policy Reformer": 0,
+    "Anti-Corruption Prosecutor": 0
+  }
+}

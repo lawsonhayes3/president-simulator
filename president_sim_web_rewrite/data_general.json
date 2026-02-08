@@ -1,0 +1,133 @@
+[
+  {
+    "title": "General: Economic Downturn Headlines",
+    "body": "Markets dip and layoffs begin. Voters want confidence, not spin.",
+    "choices": [
+      {
+        "text": "Release a credible stabilization plan",
+        "hint": "+integrity, +polls, -money",
+        "dS": {
+          "polls": 3,
+          "integrity": 2,
+          "money": -12000
+        },
+        "dC": {
+          "economy": -1
+        },
+        "log": "You look prepared and serious."
+      },
+      {
+        "text": "Blame foreigners and promise tariffs",
+        "hint": "+polls, +tension, +polarization",
+        "dS": {
+          "polls": 2,
+          "integrity": -2
+        },
+        "dC": {
+          "tension": 3,
+          "polarization": 3,
+          "economy": -1
+        },
+        "log": "It energizes supporters but spooks moderates."
+      },
+      {
+        "text": "Overpromise instant fixes",
+        "hint": "+polls now, -integrity later",
+        "dS": {
+          "polls": 4,
+          "integrity": -4,
+          "scandal": 2
+        },
+        "log": "Crowds cheer; experts call it fantasy."
+      }
+    ]
+  },
+  {
+    "title": "General: Debate Night",
+    "body": "Millions watch. A single moment can swing momentum.",
+    "choices": [
+      {
+        "text": "Policy mastery and calm tone",
+        "hint": "+integrity, +polls",
+        "dS": {
+          "polls": 3,
+          "integrity": 2
+        },
+        "dC": {
+          "mediaTrust": 1
+        },
+        "log": "You look presidential."
+      },
+      {
+        "text": "Sharp attacks and viral lines",
+        "hint": "+polls, +scandal",
+        "dS": {
+          "polls": 4,
+          "scandal": 3,
+          "integrity": -2
+        },
+        "dC": {
+          "mediaTrust": -2
+        },
+        "log": "You win clips, lose some trust."
+      },
+      {
+        "text": "Conspiracy-heavy framing",
+        "hint": "+polls with base, big media trust hit",
+        "dS": {
+          "polls": 2,
+          "integrity": -4,
+          "scandal": 4
+        },
+        "dC": {
+          "mediaTrust": -6,
+          "polarization": 4
+        },
+        "log": "Your base loves it; swing voters recoil."
+      }
+    ]
+  },
+  {
+    "title": "General: Data Targeting Scandal",
+    "body": "Your digital team proposes aggressive microtargeting that may violate privacy norms.",
+    "choices": [
+      {
+        "text": "Reject it; run broad ads",
+        "hint": "+integrity, -polls",
+        "dS": {
+          "polls": -1,
+          "integrity": 3
+        },
+        "dC": {
+          "mediaTrust": 2
+        },
+        "log": "You avoid a future scandal, but lose efficiency."
+      },
+      {
+        "text": "Approve limited targeting with safeguards",
+        "hint": "+polls, small scandal",
+        "dS": {
+          "polls": 2,
+          "money": -8000,
+          "scandal": 2
+        },
+        "log": "You compromise: effective, but not spotless."
+      },
+      {
+        "text": "Go all-in",
+        "hint": "+polls, huge scandal risk",
+        "dS": {
+          "polls": 4,
+          "money": -6000,
+          "integrity": -8,
+          "scandal": 10
+        },
+        "dC": {
+          "mediaTrust": -4
+        },
+        "log": "It works\u2026 until the inevitable expos\u00e9.",
+        "unethical": true
+      }
+    ]
+  }
+]

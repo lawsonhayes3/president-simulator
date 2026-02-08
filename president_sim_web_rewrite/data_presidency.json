@@ -1,0 +1,133 @@
+[
+  {
+    "type": "domestic",
+    "title": "Healthcare Cost Spike",
+    "body": "Premiums jump. Congress wants a plan yesterday.",
+    "choices": [
+      {
+        "text": "Bipartisan cost-control bill",
+        "hint": "+approval, +legislation",
+        "dS": {
+          "approval": 3,
+          "legislation": 2
+        },
+        "dC": {
+          "economy": 1
+        },
+        "log": "A workable reform advances."
+      },
+      {
+        "text": "Executive action bypassing Congress",
+        "hint": "+approval, +investigation",
+        "dS": {
+          "approval": 4,
+          "integrity": -5,
+          "investigation": 7,
+          "scandal": 3
+        },
+        "log": "Lawsuits and subpoenas begin.",
+        "unethical": true
+      },
+      {
+        "text": "Delay; commission study",
+        "hint": "-approval, +integrity",
+        "dS": {
+          "approval": -3,
+          "integrity": 2
+        },
+        "log": "It buys time. Public patience drops."
+      }
+    ]
+  },
+  {
+    "type": "foreign",
+    "title": "Border Clash Overseas",
+    "body": "Two nations exchange fire. Allies ask for leadership.",
+    "choices": [
+      {
+        "text": "Lead UN diplomacy",
+        "hint": "+foreign, -tension",
+        "dS": {
+          "foreign": 3,
+          "approval": 1
+        },
+        "dC": {
+          "tension": -4
+        },
+        "log": "You cool tensions\u2014temporarily."
+      },
+      {
+        "text": "Send military advisors",
+        "hint": "+approval, +tension",
+        "dS": {
+          "approval": 2,
+          "foreign": 1
+        },
+        "dC": {
+          "tension": 5
+        },
+        "log": "Strength projected; escalation risk rises."
+      },
+      {
+        "text": "Back-channel deal with concessions",
+        "hint": "-tension, +scandal",
+        "dS": {
+          "integrity": -2,
+          "scandal": 4
+        },
+        "dC": {
+          "tension": -6
+        },
+        "log": "It works if it stays secret.",
+        "unethical": true
+      }
+    ]
+  },
+  {
+    "type": "domestic",
+    "title": "Infrastructure Failure",
+    "body": "A major bridge collapses. The country demands action.",
+    "choices": [
+      {
+        "text": "Emergency funding + transparency",
+        "hint": "-money, +approval, +integrity",
+        "dS": {
+          "money": -50000,
+          "approval": 4,
+          "integrity": 3
+        },
+        "dC": {
+          "economy": 2
+        },
+        "log": "Fast response boosts confidence."
+      },
+      {
+        "text": "Blame local officials publicly",
+        "hint": "+approval short-term, -integrity",
+        "dS": {
+          "approval": 2,
+          "integrity": -3
+        },
+        "dC": {
+          "mediaTrust": -2
+        },
+        "log": "It plays on TV, but looks petty."
+      },
+      {
+        "text": "No-bid contracts to allies",
+        "hint": "+economy, huge ethics risk",
+        "dS": {
+          "integrity": -10,
+          "scandal": 8,
+          "investigation": 10
+        },
+        "dC": {
+          "economy": 3,
+          "mediaTrust": -3
+        },
+        "log": "Work starts fast. Watchdogs start digging.",
+        "unethical": true
+      }
+    ]
+  }
+]

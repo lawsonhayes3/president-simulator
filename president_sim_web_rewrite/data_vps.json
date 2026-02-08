@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Alex Rivera",
+    "archetype": "Centrist Governor",
+    "appeal": 6,
+    "competence": 5,
+    "risk": 2,
+    "notes": "Broad coalition builder. Weak base enthusiasm."
+  },
+  {
+    "name": "Morgan Shaw",
+    "archetype": "Firebrand Senator",
+    "appeal": 8,
+    "competence": 3,
+    "risk": 5,
+    "notes": "Energizes base. Opponents will dig hard."
+  },
+  {
+    "name": "Jordan Park",
+    "archetype": "National Security Expert",
+    "appeal": 5,
+    "competence": 6,
+    "risk": 3,
+    "notes": "Strong on crises. Scrutiny on past contracts."
+  },
+  {
+    "name": "Casey Bennett",
+    "archetype": "Tech/Policy Reformer",
+    "appeal": 5,
+    "competence": 7,
+    "risk": 4,
+    "notes": "Efficient operator. Vulnerable to elitist narrative."
+  },
+  {
+    "name": "Taylor Monroe",
+    "archetype": "Popular Mayor",
+    "appeal": 7,
+    "competence": 4,
+    "risk": 3,
+    "notes": "Great on TV. Admin experience questioned."
+  },
+  {
+    "name": "Samir Hassan",
+    "archetype": "Anti-Corruption Prosecutor",
+    "appeal": 4,
+    "competence": 6,
+    "risk": 1,
+    "notes": "Boosts integrity. Can annoy insiders."
+  }
+]
